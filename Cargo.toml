@@ -1,0 +1,18 @@
+[package]
+name = "ara1123"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1123 Anxiety Support - practical self-care grounding sessions, local/private, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1123"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1123"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
