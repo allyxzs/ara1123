@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1123">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#0d9488"/></linearGradient></defs>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="#04211d"/>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke="url(#g)" stroke-width="4"/>
+<circle cx="52" cy="96" r="34" fill="none" stroke="url(#g)" stroke-width="7"/>
+<circle cx="112" cy="96" r="27" fill="none" stroke="#2dd4bf" stroke-width="7"/>
+<circle cx="162" cy="96" r="21" fill="none" stroke="#5eead4" stroke-width="7"/>
+<circle cx="200" cy="96" r="15" fill="none" stroke="#99f6e4" stroke-width="7"/>
+<circle cx="52" cy="96" r="7" fill="#2dd4bf"/><circle cx="112" cy="96" r="6" fill="#2dd4bf"/>
+<circle cx="162" cy="96" r="5" fill="#5eead4"/><circle cx="200" cy="96" r="4" fill="#99f6e4"/>
+<text x="120" y="168" text-anchor="middle" font-family="monospace" font-size="30" font-weight="700" fill="#ecfdf9">5·4·3·2·1</text>
+<text x="120" y="205" text-anchor="middle" font-family="monospace" font-size="28" font-weight="700" fill="#99f6e4">ARA 1123</text>
+</svg>
